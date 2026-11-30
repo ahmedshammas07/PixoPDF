@@ -38,6 +38,7 @@ jobs:
         working-directory: pixopdf
         env:
           VITE_BASE: /PixoPDF/
+          VITE_SITE_URL: https://ahmedshammas07.github.io/PixoPDF
         run: npm run build
 
       - name: Upload website
