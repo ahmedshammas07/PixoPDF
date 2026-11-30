@@ -1,0 +1,9 @@
+[
+  { "path": "", "title": "PixoPDF – Free Online PDF Tools | PDF Made Simple", "description": "Merge, split, compress and convert PDFs, resize images and make QR codes. PixoPDF works in your browser, so your files stay on your device." },
+  { "path": "tools", "title": "All PDF and Image Tools | PixoPDF", "description": "Browse every PixoPDF tool: convert, merge, split, rotate, compress and unlock PDFs, plus an image compressor, image resizer and QR code generator." },
+  { "path": "about", "title": "About PixoPDF – PDF Made Simple", "description": "Learn what PixoPDF is, how it processes files in your browser instead of a server, and what its honest limits are." },
+  { "path": "contact", "title": "Contact PixoPDF", "description": "Questions, bug reports or ideas for new tools? Get in touch with the PixoPDF team by email." },
+  { "path": "faq", "title": "PixoPDF FAQ – Questions About Privacy, Limits and Quality", "description": "Answers about how PixoPDF protects your files, file size limits, lossless versus lossy compression and browser support." },
+  { "path": "privacy", "title": "Privacy Policy | PixoPDF", "description": "How PixoPDF handles your files and data: files are processed in your browser, there are no accounts and no tracking scripts." },
+  { "path": "terms", "title": "Terms of Service | PixoPDF", "description": "The terms for using PixoPDF: free use, your responsibilities for the files you process, and the limits of the service." }
+]

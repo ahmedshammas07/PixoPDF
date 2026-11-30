@@ -1,0 +1,257 @@
+[
+  {
+    "slug": "pdf-to-jpg", "name": "PDF to JPG", "category": "convert", "icon": "pdf-image", "status": "live", "popular": true,
+    "short": "Turn every PDF page into a JPG picture.",
+    "title": "PDF to JPG Converter – Free, Private, In Your Browser | PixoPDF",
+    "description": "Convert PDF pages to JPG images in your browser. Pick the resolution and quality, then download one image or a ZIP of all pages. Files never leave your device.",
+    "h1": "Convert PDF to JPG",
+    "intro": "Save each page of a PDF as a JPG image. Choose the sharpness you need and download the pages one by one or as a ZIP.",
+    "steps": ["Add a PDF file.", "Choose the resolution and quality.", "Click Convert and download your JPG images."],
+    "about": [
+      "JPG is the most widely supported picture format, which makes it a good choice when you want to share a page in a chat, drop it into a slide or upload it to a site that does not accept PDFs. This tool draws each page of your PDF on a canvas inside your browser and saves the result as a JPG.",
+      "Resolution is measured in DPI. 150 DPI is a good balance for screens, while 300 DPI suits printing but creates larger files. JPG is a lossy format: a higher quality setting keeps more detail and makes a bigger file. Page backgrounds are always white because JPG has no transparency."
+    ],
+    "faq": [
+      { "q": "Does my PDF get uploaded?", "a": "No. The conversion runs inside your browser, so the document stays on your device." },
+      { "q": "Which DPI should I choose?", "a": "Use 72 to 150 DPI for screens and messaging, and 200 to 300 DPI if you plan to print the images." },
+      { "q": "Can I convert only some pages?", "a": "Yes. Type a range such as 1-3, 7 in the pages box and only those pages are converted." }
+    ],
+    "related": ["pdf-to-png", "jpg-to-pdf", "split-pdf"]
+  },
+  {
+    "slug": "jpg-to-pdf", "name": "JPG to PDF", "category": "convert", "icon": "image-pdf", "status": "live", "popular": true,
+    "short": "Combine JPG, PNG or WebP images into one PDF.",
+    "title": "JPG to PDF Converter – Combine Images Into a PDF | PixoPDF",
+    "description": "Turn JPG, PNG or WebP images into a single PDF. Reorder pictures, pick the page size and margins, and download the PDF. Everything runs locally in your browser.",
+    "h1": "Convert JPG to PDF",
+    "intro": "Put one or many pictures into a single PDF. Drag in your images, put them in the right order and choose a page size.",
+    "steps": ["Add your images.", "Put them in order and pick a page size.", "Click Create PDF and download the file."],
+    "about": [
+      "Scanning receipts with your phone, collecting photos of a form or putting pictures in one handout all end up as the same job: many images, one document. This tool places each image on its own page in the order you choose.",
+      "You can fit each page to its image, or use A4 or US Letter with a margin of your choice. JPG and PNG images are embedded directly. Other formats such as WebP are converted first. Photos that depend on EXIF rotation may need to be rotated before you add them."
+    ],
+    "faq": [
+      { "q": "Which image types are supported?", "a": "JPG, PNG and WebP files." },
+      { "q": "Will the image quality drop?", "a": "JPG and PNG files are placed into the PDF as they are, without recompressing them." },
+      { "q": "Is there a limit on the number of images?", "a": "There is no fixed limit, but very large batches use a lot of memory. If your browser struggles, create the PDF in smaller groups and merge them afterwards." }
+    ],
+    "related": ["merge-pdf", "pdf-to-jpg", "image-compressor"]
+  },
+  {
+    "slug": "pdf-to-png", "name": "PDF to PNG", "category": "convert", "icon": "pdf-image", "status": "live", "popular": false,
+    "short": "Save PDF pages as sharp, lossless PNG images.",
+    "title": "PDF to PNG Converter – Sharp Page Images | PixoPDF",
+    "description": "Convert PDF pages to PNG images with crisp text and lines. Choose the resolution, select pages and download a ZIP. Processing happens in your browser.",
+    "h1": "Convert PDF to PNG",
+    "intro": "Export PDF pages as PNG images. PNG keeps text and line art crisp, which makes it ideal for diagrams and screenshots.",
+    "steps": ["Add a PDF file.", "Choose the resolution.", "Click Convert and download the PNG images."],
+    "about": [
+      "PNG is a lossless image format. Nothing is thrown away when the page is saved, so sharp edges stay sharp. That is why PNG is often better than JPG for charts, slides and pages that are mostly text.",
+      "The trade-off is file size: PNG images of full pages can be several times bigger than JPG versions. If size matters more than perfect edges, try the PDF to JPG tool instead."
+    ],
+    "faq": [
+      { "q": "When should I choose PNG over JPG?", "a": "Choose PNG for text, diagrams and flat colours. Choose JPG for photographs where a small file matters more." },
+      { "q": "Are the PNG files transparent?", "a": "No. Pages are drawn on a white background." }
+    ],
+    "related": ["pdf-to-jpg", "jpg-to-pdf", "image-resizer"]
+  },
+  {
+    "slug": "merge-pdf", "name": "Merge PDF", "category": "organize", "icon": "merge", "status": "live", "popular": true,
+    "short": "Join several PDFs into one document.",
+    "title": "Merge PDF Files – Combine PDFs Online for Free | PixoPDF",
+    "description": "Combine two or more PDF files into one document. Reorder files before merging and download the result. Your PDFs are processed in your browser, never uploaded.",
+    "h1": "Merge PDF files",
+    "intro": "Combine several PDFs into one. Add your files, put them in the order you want and merge.",
+    "steps": ["Add two or more PDF files.", "Move them into the order you want.", "Click Merge and download the combined PDF."],
+    "about": [
+      "Merging is useful for application packs, invoices, chapters of a report or any set of documents that should travel together. The pages of each file are copied into the new PDF in the order shown on screen.",
+      "Merging is a lossless operation: the pages are copied rather than redrawn, so text stays selectable and quality does not change. Password-protected files must be unlocked before they can be merged."
+    ],
+    "faq": [
+      { "q": "Does merging reduce quality?", "a": "No. Pages are copied as they are, so text and images are not recompressed." },
+      { "q": "Can I merge a password-protected PDF?", "a": "Not directly. Remove the password first with the Unlock PDF tool, if you are allowed to." },
+      { "q": "How many files can I merge?", "a": "As many as your device memory allows. Very large files may need to be merged in smaller groups." }
+    ],
+    "related": ["split-pdf", "reorder-pdf", "compress-pdf"]
+  },
+  {
+    "slug": "split-pdf", "name": "Split PDF", "category": "organize", "icon": "split", "status": "live", "popular": true,
+    "short": "Cut a PDF into separate files by page or range.",
+    "title": "Split PDF – Separate Pages or Ranges Online | PixoPDF",
+    "description": "Split a PDF into single pages, custom ranges or equal parts. Download every part as a ZIP. Free, private and processed entirely in your browser.",
+    "h1": "Split a PDF file",
+    "intro": "Break one PDF into several smaller files. Split every page, cut by ranges you type, or make parts of equal length.",
+    "steps": ["Add a PDF file.", "Choose how to split it.", "Click Split and download the parts."],
+    "about": [
+      "Splitting helps when you need to send only one section of a long document or want to archive each page separately. You can split into single pages, type ranges such as 1-3, 4-6, or ask for parts with a fixed number of pages.",
+      "Like merging, splitting copies pages without redrawing them, so quality is unchanged. Each part is a normal PDF, and when there is more than one you can download them together as a ZIP."
+    ],
+    "faq": [
+      { "q": "How do I split a PDF into two files?", "a": "Choose By ranges and type for example 1-4, 5-10. You get one PDF for each range." },
+      { "q": "Will the pages keep their quality?", "a": "Yes. Pages are copied directly, so there is no recompression." }
+    ],
+    "related": ["extract-pdf-pages", "merge-pdf", "reorder-pdf"]
+  },
+  {
+    "slug": "extract-pdf-pages", "name": "Extract PDF Pages", "category": "organize", "icon": "extract", "status": "live", "popular": false,
+    "short": "Pick the pages you want and save them as a new PDF.",
+    "title": "Extract Pages From a PDF – Pick and Save | PixoPDF",
+    "description": "Select pages in a PDF by clicking thumbnails or typing a range, then save only those pages as a new PDF. Runs privately in your browser.",
+    "h1": "Extract pages from a PDF",
+    "intro": "Choose the pages you need and save them as a new PDF. Click thumbnails or type a range such as 2-5, 9.",
+    "steps": ["Add a PDF file.", "Click the pages you want to keep.", "Click Extract pages and download the new PDF."],
+    "about": [
+      "Extracting pages is the quickest way to pull a signature page, a single chapter or a few relevant pages out of a large document. The original file is never changed; you receive a new PDF containing only your selection.",
+      "Pages are saved in their original order. If you also want to change the order, use the Reorder PDF tool afterwards."
+    ],
+    "faq": [
+      { "q": "Is the original PDF changed?", "a": "No. Your original stays as it is and you download a separate new file." },
+      { "q": "What is the difference from Split PDF?", "a": "Extract creates one new PDF from the pages you pick. Split cuts the whole document into several files." }
+    ],
+    "related": ["split-pdf", "reorder-pdf", "rotate-pdf"]
+  },
+  {
+    "slug": "rotate-pdf", "name": "Rotate PDF", "category": "organize", "icon": "rotate", "status": "live", "popular": false,
+    "short": "Turn single pages or the whole PDF the right way up.",
+    "title": "Rotate PDF Pages – Fix Sideways Scans Online | PixoPDF",
+    "description": "Rotate individual PDF pages or the whole document by 90 degrees and save the result. See thumbnails before you download. Private, in-browser processing.",
+    "h1": "Rotate PDF pages",
+    "intro": "Fix sideways or upside-down pages. Rotate one page at a time or the entire document, then save.",
+    "steps": ["Add a PDF file.", "Rotate pages with the buttons under each thumbnail.", "Click Save rotated PDF."],
+    "about": [
+      "Scanners and phone apps often produce pages that are turned the wrong way. Here you can see every page as a thumbnail and turn only the ones that need it, or rotate everything at once.",
+      "Rotation changes how the page is displayed and does not redraw the content, so text stays selectable and quality does not change."
+    ],
+    "faq": [
+      { "q": "Can I rotate only one page?", "a": "Yes. Use the arrows under that page's thumbnail." },
+      { "q": "Does rotating lower quality?", "a": "No. Only the page orientation is changed." }
+    ],
+    "related": ["reorder-pdf", "extract-pdf-pages", "merge-pdf"]
+  },
+  {
+    "slug": "reorder-pdf", "name": "Reorder PDF Pages", "category": "organize", "icon": "reorder", "status": "live", "popular": false,
+    "short": "Drag pages into a new order or remove the ones you don't need.",
+    "title": "Reorder PDF Pages – Drag and Rearrange Online | PixoPDF",
+    "description": "Rearrange the pages of a PDF by dragging thumbnails or using arrow buttons, and delete pages you do not want. Free and processed in your browser.",
+    "h1": "Reorder PDF pages",
+    "intro": "Rearrange the pages of your PDF. Drag thumbnails, use the arrow buttons, or remove pages you do not need.",
+    "steps": ["Add a PDF file.", "Drag pages or use the arrows to change the order.", "Click Save PDF and download the result."],
+    "about": [
+      "If a scan came out in the wrong order or a page needs to move to the front, you can fix it in a few clicks. Thumbnails show exactly what each page contains.",
+      "You can also remove pages using the cross button. Reordering copies the pages without redrawing them, so quality stays the same."
+    ],
+    "faq": [
+      { "q": "Can I delete pages here too?", "a": "Yes. Use the remove button on a thumbnail. At least one page must remain." },
+      { "q": "Does it work on phones?", "a": "Yes. On touch screens the arrow buttons are easier to use than dragging." }
+    ],
+    "related": ["rotate-pdf", "extract-pdf-pages", "merge-pdf"]
+  },
+  {
+    "slug": "compress-pdf", "name": "Compress PDF", "category": "optimize", "icon": "compress", "status": "live", "popular": true,
+    "short": "Make a PDF smaller, with honest before and after sizes.",
+    "title": "Compress PDF – Reduce File Size in Your Browser | PixoPDF",
+    "description": "Shrink a PDF with a safe optimise mode or a stronger image-based mode. See the before and after size. Lossless and lossy options are clearly explained.",
+    "h1": "Compress PDF",
+    "intro": "Reduce the size of a PDF. Start with the safe optimise mode, or choose the stronger image mode when you need a much smaller file.",
+    "steps": ["Add a PDF file.", "Choose a mode and level.", "Click Compress and compare the sizes."],
+    "about": [
+      "There are two very different kinds of compression. Lossless compression rewrites the file more efficiently and keeps every detail exactly as it was, but it often saves only a little. Lossy compression throws away some detail to get a much smaller file, and the lost detail cannot be recovered.",
+      "Optimise (lossless) mode repacks the PDF structure. Smaller file (lossy) mode redraws each page as a JPEG image, which can shrink scanned or image-heavy files a lot, but text becomes part of the picture and can no longer be selected or searched. If a result would be larger than your original, PixoPDF keeps the original and tells you."
+    ],
+    "faq": [
+      { "q": "Is PDF compression lossless?", "a": "Only the Optimise mode is lossless. The Smaller file mode is lossy and turns pages into images." },
+      { "q": "Why did my file barely change?", "a": "Many PDFs are already well packed. Try the Smaller file mode if you can accept losing selectable text." },
+      { "q": "Does this optimise images inside the PDF?", "a": "The Smaller file mode recompresses everything on the page, including images, as JPEG at the quality level you choose." }
+    ],
+    "related": ["merge-pdf", "split-pdf", "image-compressor"]
+  },
+  {
+    "slug": "protect-pdf", "name": "Protect PDF", "category": "security", "icon": "lock", "status": "soon", "popular": false,
+    "short": "Add a password to a PDF. Coming soon.",
+    "title": "Protect PDF With a Password – Coming Soon | PixoPDF",
+    "description": "Password protection for PDFs is planned for PixoPDF. Here is why it is not available yet and what you can do in the meantime.",
+    "h1": "Protect PDF (coming soon)",
+    "intro": "Password protection is not available yet.",
+    "steps": [],
+    "about": [
+      "Adding a password means encrypting the document. The PDF library PixoPDF uses for editing pages cannot do that, and weak or untested encryption would give a false sense of security. So this tool is switched off until a trustworthy, tested approach is added.",
+      "In the meantime you can protect a PDF using the password option in your office software's Export or Save as PDF settings, or in a desktop PDF app."
+    ],
+    "faq": [
+      { "q": "Why is it not available?", "a": "Real encryption needs to be done correctly or it is worthless. PixoPDF does not offer features it cannot guarantee." }
+    ],
+    "related": ["unlock-pdf", "merge-pdf", "compress-pdf"]
+  },
+  {
+    "slug": "unlock-pdf", "name": "Unlock PDF", "category": "security", "icon": "unlock", "status": "live", "popular": false,
+    "short": "Remove the password from a PDF you own, using the password.",
+    "title": "Unlock PDF – Remove a Known Password | PixoPDF",
+    "description": "Remove the open-password from a PDF when you know the password. The copy is rebuilt from page images, so text is no longer selectable. Runs in your browser.",
+    "h1": "Unlock a PDF",
+    "intro": "Make a password-free copy of a PDF you are allowed to open. You must enter the correct password; this tool cannot guess or crack passwords.",
+    "steps": ["Add the protected PDF.", "Type its password and confirm you are allowed to unlock it.", "Click Unlock and download the copy."],
+    "about": [
+      "Sometimes you are tired of typing the same password for a file you own. PixoPDF opens the document with your password and builds a new copy that does not ask for one. It does not bypass or break any protection: without the correct password nothing happens.",
+      "Important limit: the new copy is rebuilt from page pictures. It looks the same, but text is no longer selectable or searchable and the file can be larger. Only unlock documents you own or have permission to unlock."
+    ],
+    "faq": [
+      { "q": "Can you recover a forgotten password?", "a": "No. PixoPDF only works when you supply the correct password." },
+      { "q": "Why can't I select text in the result?", "a": "The unlocked copy is made of page images, which keeps the tool fully in your browser but removes the text layer." }
+    ],
+    "related": ["protect-pdf", "merge-pdf", "compress-pdf"]
+  },
+  {
+    "slug": "image-compressor", "name": "Image Compressor", "category": "extras", "icon": "image-compress", "status": "live", "popular": false,
+    "short": "Shrink JPG, PNG and WebP images and compare sizes.",
+    "title": "Image Compressor – Make JPG, PNG and WebP Smaller | PixoPDF",
+    "description": "Compress JPG, PNG or WebP images in your browser. Choose quality and format, see how much space you save and download everything as a ZIP.",
+    "h1": "Compress images",
+    "intro": "Make pictures smaller for email, websites and uploads. Choose the quality, see the saving for each image and download them all.",
+    "steps": ["Add one or more images.", "Pick the quality and format.", "Click Compress and download."],
+    "about": [
+      "Images compressed here are re-encoded in your browser as JPEG or WebP at the quality you pick. This is lossy compression: some fine detail is discarded, and values around 70 to 85 usually look nearly identical for photographs while saving a lot of space.",
+      "If an image would become larger after compression, which can happen with already-optimised files, PixoPDF keeps your original instead of handing you a worse result. You can also limit the longest side to shrink large camera photos."
+    ],
+    "faq": [
+      { "q": "Is image compression lossless?", "a": "JPEG and WebP output is lossy. Choosing a high quality keeps the loss hard to notice." },
+      { "q": "Why did a PNG get bigger?", "a": "Photographs saved as PNG are often large, but already-optimised PNGs can grow when re-encoded. Convert them to WebP or JPEG for smaller files." }
+    ],
+    "related": ["image-resizer", "jpg-to-pdf", "compress-pdf"]
+  },
+  {
+    "slug": "image-resizer", "name": "Image Resizer", "category": "extras", "icon": "resize", "status": "live", "popular": false,
+    "short": "Change the size of images by percentage or exact pixels.",
+    "title": "Image Resizer – Resize JPG, PNG and WebP Online | PixoPDF",
+    "description": "Resize images by percentage, to fit inside a box or to exact pixel sizes. Convert the format at the same time. Private, in-browser image resizing.",
+    "h1": "Resize images",
+    "intro": "Change the dimensions of your pictures. Scale by percentage, fit them inside a box or set exact width and height.",
+    "steps": ["Add one or more images.", "Choose how to resize them.", "Click Resize and download."],
+    "about": [
+      "Resize by percentage when you simply want things smaller or larger. Use fit-inside-a-box to make sure no image is wider or taller than a limit while keeping its shape. Use exact size only when you need specific pixels, because it can stretch a picture.",
+      "You can also change the format at the same time, for example from PNG to JPG. Enlarging an image cannot add detail that was never there, so enlarged pictures look softer."
+    ],
+    "faq": [
+      { "q": "Will my image be stretched?", "a": "Only if you choose Exact size and give a ratio different from the original. The other modes keep the shape." },
+      { "q": "Are EXIF orientation tags respected?", "a": "Yes. Photos from phones are rotated correctly before resizing." }
+    ],
+    "related": ["image-compressor", "jpg-to-pdf", "qr-code-generator"]
+  },
+  {
+    "slug": "qr-code-generator", "name": "QR Code Generator", "category": "extras", "icon": "qr", "status": "live", "popular": true,
+    "short": "Create a QR code for a link or text and download it.",
+    "title": "QR Code Generator – Free PNG and SVG Download | PixoPDF",
+    "description": "Create a QR code for a link or text. Choose size, colours and error correction, and download PNG or SVG. Generated in your browser.",
+    "h1": "QR code generator",
+    "intro": "Type a link or any text and get a QR code you can download as PNG or SVG.",
+    "steps": ["Type or paste your link or text.", "Adjust size, colours and error correction.", "Download the PNG or SVG."],
+    "about": [
+      "The code is created entirely in your browser from the text you enter. Nothing is sent anywhere, and the codes never expire because they are not linked to an account or a redirect service.",
+      "Keep strong contrast between the dark and light colours so cameras can read the code, and test it with a phone before printing. Higher error correction makes the code denser but lets it stay readable if part of it is damaged."
+    ],
+    "faq": [
+      { "q": "Do the codes expire?", "a": "No. The code simply contains your text, so it works for as long as the link inside it works." },
+      { "q": "PNG or SVG?", "a": "Use SVG for print because it stays sharp at any size. Use PNG for screens and documents." }
+    ],
+    "related": ["image-resizer", "image-compressor", "jpg-to-pdf"]
+  }
+]
