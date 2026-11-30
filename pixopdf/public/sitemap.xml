@@ -1,0 +1,71 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Pages -->
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/tools/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/about/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/contact/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/faq/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/terms/</loc>
+  </url>
+
+  <!-- PDF Tools -->
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/pdf-to-jpg/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/jpg-to-pdf/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/pdf-to-png/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/merge-pdf/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/split-pdf/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/extract-pdf-pages/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/rotate-pdf/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/reorder-pdf/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/compress-pdf/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/unlock-pdf/</loc>
+  </url>
+
+  <!-- Image and Extra Tools -->
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/image-compressor/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/image-resizer/</loc>
+  </url>
+  <url>
+    <loc>https://ahmedshammas07.github.io/PixoPDF/qr-code-generator/</loc>
+  </url>
+
+</urlset>
