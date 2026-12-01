@@ -1,3 +1,4 @@
+
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '../components/Breadcrumbs';
@@ -22,8 +23,13 @@ export function About() {
   return (
     <Page path="about" title="About PixoPDF">
       <p>PixoPDF is a set of free PDF and image tools that work inside your web browser. Our idea is simple: {SITE.tagline.toLowerCase()} Open a tool, add a file, download the result.</p>
+
+      <h2>Founder</h2>
+      <p>PixoPDF was founded by Ahmed Shammas, with the goal of making PDF and image tools simple, free and accessible to everyone.</p>
+
       <h2>How it works</h2>
       <p>Most online PDF sites send your documents to a server. PixoPDF does not. The code that merges, splits, converts and compresses runs on your own device, inside the page you have open. That means your documents are not uploaded to us.</p>
+
       <h2>What we promise, and what we do not</h2>
       <ul>
         <li>Tools that appear as available really work. Tools that are not ready say <em>Coming soon</em>.</li>
